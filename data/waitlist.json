@@ -1,0 +1,16 @@
+[
+  {
+    "id": "wait-1767904273864-pnz4ex82f",
+    "roomId": "room-1",
+    "minCapacity": 10,
+    "features": [
+      "projeksiyon",
+      "whiteboard",
+      "video-konferans"
+    ],
+    "desiredStart": "2026-01-08T09:00:00+03:00",
+    "desiredEnd": "2026-01-08T10:00:00+03:00",
+    "owner": "Gizem Yağmur ERGELEN",
+    "createdAt": "2026-01-08T20:31:13.864Z"
+  }
+]

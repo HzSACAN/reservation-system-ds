@@ -1,0 +1,72 @@
+[
+  {
+    "id": "res-1",
+    "roomId": "room-1",
+    "title": "Haftalık Planlama Toplantısı",
+    "owner": "Ahmet Yılmaz",
+    "start": "2026-01-08T09:00:00+03:00",
+    "end": "2026-01-08T10:00:00+03:00",
+    "createdAt": "2026-01-07T15:00:00+03:00",
+    "updatedAt": "2026-01-07T15:00:00+03:00"
+  },
+  {
+    "id": "res-2",
+    "roomId": "room-1",
+    "title": "Proje Değerlendirme",
+    "owner": "Mehmet Kaya",
+    "start": "2026-01-08T14:00:00+03:00",
+    "end": "2026-01-08T16:00:00+03:00",
+    "createdAt": "2026-01-07T16:00:00+03:00",
+    "updatedAt": "2026-01-07T16:00:00+03:00"
+  },
+  {
+    "id": "res-3",
+    "roomId": "room-3",
+    "title": "Şirket Genel Toplantısı",
+    "owner": "Ayşe Demir",
+    "start": "2026-01-09T10:00:00+03:00",
+    "end": "2026-01-09T12:00:00+03:00",
+    "createdAt": "2026-01-06T10:00:00+03:00",
+    "updatedAt": "2026-01-06T10:00:00+03:00"
+  },
+  {
+    "id": "res-4",
+    "roomId": "room-2",
+    "title": "1-1 Görüşme",
+    "owner": "Fatma Öz",
+    "start": "2026-01-08T11:00:00+03:00",
+    "end": "2026-01-08T11:30:00+03:00",
+    "createdAt": "2026-01-07T09:00:00+03:00",
+    "updatedAt": "2026-01-07T09:00:00+03:00"
+  },
+  {
+    "id": "res-1767901292704-f5ook6fdz",
+    "roomId": "room-1",
+    "title": "Waitlist: Yağmur",
+    "owner": "Yağmur",
+    "start": "2026-01-08T05:00:00+03:00",
+    "end": "2026-01-08T06:00:00+03:00",
+    "createdAt": "2026-01-08T19:41:32.705Z",
+    "updatedAt": "2026-01-08T19:41:32.705Z"
+  },
+  {
+    "id": "res-1767901292705-5dai5kbj9",
+    "roomId": "room-1",
+    "title": "Waitlist: Yağmur",
+    "owner": "Yağmur",
+    "start": "2026-01-08T13:00:00+03:00",
+    "end": "2026-01-08T14:00:00+03:00",
+    "createdAt": "2026-01-08T19:41:32.705Z",
+    "updatedAt": "2026-01-08T19:41:32.705Z"
+  },
+  {
+    "id": "res-1767901491761-rgolirb08",
+    "roomId": "room-3",
+    "title": "İş2",
+    "owner": "Gizemli",
+    "start": "2026-01-08T09:00:00+03:00",
+    "end": "2026-01-08T10:00:00+03:00",
+    "createdAt": "2026-01-08T19:44:51.761Z",
+    "updatedAt": "2026-01-08T19:44:51.761Z"
+  }
+]

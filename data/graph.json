@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    { "id": "loc-1", "name": "1. Kat Batı" },
+    { "id": "loc-2", "name": "1. Kat Doğu" },
+    { "id": "loc-3", "name": "2. Kat Merkez" },
+    { "id": "loc-4", "name": "2. Kat Batı" },
+    { "id": "loc-5", "name": "1. Kat Merkez" },
+    { "id": "loc-lobby", "name": "Lobi" },
+    { "id": "loc-elevator", "name": "Asansör" }
+  ],
+  "edges": [
+    { "from": "loc-lobby", "to": "loc-1", "weight": 30 },
+    { "from": "loc-lobby", "to": "loc-2", "weight": 35 },
+    { "from": "loc-lobby", "to": "loc-5", "weight": 20 },
+    { "from": "loc-lobby", "to": "loc-elevator", "weight": 10 },
+    { "from": "loc-1", "to": "loc-5", "weight": 15 },
+    { "from": "loc-2", "to": "loc-5", "weight": 15 },
+    { "from": "loc-1", "to": "loc-2", "weight": 25 },
+    { "from": "loc-elevator", "to": "loc-3", "weight": 20 },
+    { "from": "loc-elevator", "to": "loc-4", "weight": 25 },
+    { "from": "loc-3", "to": "loc-4", "weight": 15 }
+  ]
+}

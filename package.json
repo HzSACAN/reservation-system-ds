@@ -1,0 +1,32 @@
+{
+  "name": "reservation-system",
+  "version": "1.0.0",
+  "description": "TypeScript Randevu/Salon Rezervasyon Sistemi - AVL Interval Tree, Dijkstra, Stack/Queue, Min-Heap",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev:cli": "tsx src/cli/cli.ts",
+    "dev:server": "tsx server/server.ts",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "demo": "tsx src/cli/demo.ts",
+    "export": "tsx src/io/export-runner.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@types/readline-sync": "^1.4.8",
+    "concurrently": "^8.2.2",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.1.0"
+  }
+}

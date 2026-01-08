@@ -1,0 +1,53 @@
+[
+  {
+    "id": "room-1",
+    "name": "Toplantı Salonu A",
+    "capacity": 10,
+    "features": [
+      "projeksiyon",
+      "whiteboard",
+      "video-konferans"
+    ],
+    "locationNodeId": "loc-1"
+  },
+  {
+    "id": "room-2",
+    "name": "Toplantı Salonu B",
+    "capacity": 6,
+    "features": [
+      "whiteboard"
+    ],
+    "locationNodeId": "loc-2"
+  },
+  {
+    "id": "room-3",
+    "name": "Konferans Salonu",
+    "capacity": 50,
+    "features": [
+      "projeksiyon",
+      "video-konferans",
+      "ses-sistemi"
+    ],
+    "locationNodeId": "loc-3"
+  },
+  {
+    "id": "room-4",
+    "name": "Eğitim Odası",
+    "capacity": 20,
+    "features": [
+      "projeksiyon",
+      "whiteboard",
+      "bilgisayarlar"
+    ],
+    "locationNodeId": "loc-4"
+  },
+  {
+    "id": "room-5",
+    "name": "Küçük Toplantı Odası",
+    "capacity": 4,
+    "features": [
+      "whiteboard"
+    ],
+    "locationNodeId": "loc-5"
+  }
+]
